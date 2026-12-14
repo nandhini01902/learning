@@ -21,3 +21,4 @@ Week 4: Advanced RAG and Evaluation
 	Day 6-7	Putting it All Together	1. How can we design a basic RAG system from scratch? 2. What are the key considerations when deploying a RAG-based solution? 3. How can prompt engineering be integrated into the RAG pipeline? 4. What are some potential applications of a well-implemented RAG system? 5. How can the learned concepts be applied to real-world NLP challenges?
 
 https://app.notion.com/p/ML-Learning-Plan-for-4-Weeks-42990b91dd8081bdb643d633c38ecb96
+https://chatgpt.com/share/6b1fd93e-00f0-83ee-801e-ac0016fb1bec
